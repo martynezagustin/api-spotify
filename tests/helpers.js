@@ -18,7 +18,6 @@ async function createTestUser(app) {
         username: 'test_user',
         password: 'TestPassword123!'
     })
-
     return {cookie: userLogin.header['set-cookie'], userLogin}
 }
 

@@ -23,6 +23,7 @@ afterAll(async () => {
 
 describe('Artist API endpoints', () => {
     it('should create a new artist and get that profile in fake DB', async () => {
+        console.log('La cookie', cookie)
         const res = await request(app).post('/artists').set('Cookie', cookie).send({
             artistName: 'Test Artist',
             bio: 'This is a test artist bio.',
