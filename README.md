@@ -18,7 +18,7 @@ API REST de streaming musical construida con **Node.js, Express y MongoDB (Mongo
 | Runtime | Node.js |
 | Framework | Express |
 | Base de datos | MongoDB + Mongoose |
-| JWT | | Para autenticación |
+| JWT |  Para autenticación |
 | Bcrypt | Para contraseñas hasheadas seguras |
 | Testing | Jest + Supertest |
 
