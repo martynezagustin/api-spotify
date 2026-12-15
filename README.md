@@ -140,4 +140,4 @@ api-spotify/
 - [ ] <Recomendaciones según reproducciones>
 
 ## Autor
-**Agustín Martynez**: [GitHub](https://github.com/martynezagustin) · [LinkedIn](https://www.linkedin.com/in/agust%C3%ADn-mart%C3%ADnez-medina/)
+**Agustín Martínez Medina**: [GitHub](https://github.com/martynezagustin) · [LinkedIn](https://www.linkedin.com/in/agust%C3%ADn-mart%C3%ADnez-medina/)
